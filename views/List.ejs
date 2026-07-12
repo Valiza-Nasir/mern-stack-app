@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add List</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <%- include("Navbar") %>
+   <h1 class="heading">Task List</h1>
+
+<div class="task-list">
+    <% data?.forEach((value) => { %>
+        <div class="task-card">
+            <h2><%= value.title %></h2>
+            <p><%= value.description %></p>
+            <div class="btn-group">
+                <a href="/update/<%= value._id %>" class="edit-btn">Edit</a>
+                <a href="/delete/<%= value._id %>" class="delete-btn">Delete</a>
+            </div>
+        </div>
+    <% }) %>
+</div>
+</body>
+</html>

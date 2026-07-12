@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Update List</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <%- include("Navbar") %>
+    <div class="container">
+      <h1>Update Task</h1>
+      <form action="/update/<%= data._id %>" method="POST">
+        <input
+          type="text"
+          name="title"
+          placeholder="Enter Title"
+          value="<%= data.title %>"
+        />
+        <textarea name="description" placeholder="Enter Description" rows="5">
+<%= data.description %></textarea
+        >
+        <button>Update Task</button>
+      </form>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Task</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <%- include("Navbar") %>
+    <div class="container">
+      <h1>Add Task</h1>
+      <form action="/create" method="post">
+        <input type="text" name="title" placeholder="Enter Title" />
+        <textarea
+          name="description"
+          placeholder="Enter Description"
+          rows="5"
+        ></textarea>
+        <button>Add Task</button>
+      </form>
+    </div>
+  </body>
+</html>
