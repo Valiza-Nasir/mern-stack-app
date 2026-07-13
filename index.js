@@ -12,7 +12,7 @@ app.use(express.urlencoded({ extended: true }));
 
 await mongoose
   .connect(
-    "mongodb+srv://Valiza:Valiza%40123@cluster0.zkfgxan.mongodb.net/create_user?appName=Cluster0",
+    "localhost:3000",
   )
   .then(() => console.log("Connected!"));
 
